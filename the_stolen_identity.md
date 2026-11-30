@@ -63,7 +63,7 @@ The investigation next focused on understanding how the attacker intended to sur
 
 Review of the Owners blade revealed that a second application registration had been added as an owner of the legacy application. This rogue application provided the attacker with a mechanism for regaining control of the legacy application if the original client secret was discovered and removed.
 
-A review of the legacy application's API permissions revealed that Microsoft Graph application permissions had already been granted administrative consent. This significantly increased the impact of compromise because ownership of the application effectively provided indirect control over those capabilities.
+A review of the legacy application's API permissions revealed that Microsoft Graph application permissions had already been granted administrative consent. This significantly increased the impact of compromise because ownership of the legacy application effectively provided indirect control over those capabilities or permissions.
 
 **Finding:** A rogue application had been added as an owner of the legacy application.
 
