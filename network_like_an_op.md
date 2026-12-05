@@ -111,4 +111,10 @@ The most surprising discovery was that a subnet configured with a forced-tunnel 
 
 I was also surprised by how important DNS was to the overall design. The application never needs to know the Private Endpoint's IP address. By querying the storage account name, the Private DNS Zone automatically returns the private address and makes the entire process transparent to the application. 
 
-This lab changed how I think about troubleshooting network connectivity. Instead of looking for a single configuration setting, I learned that the correct answer often emerges only after following the packet through every layer of the environment.
+This lab changed how I think about troubleshooting network connectivity. Instead of looking for a single configuration setting, I learned that the correct answer often emerges only after following the packet through every layer of the environment. 
+
+---
+
+## Resume Line
+
+> Traced an end-to-end Azure network path from a workload subnet to a private-endpoint-protected Storage Account by analyzing VNet, NSG, route table, Private Endpoint, and Private DNS configurations. Identified how Private Endpoint /32 system routes override a 0.0.0.0/0 forced-tunnel route through longest-prefix matching and documented findings in a technical ticket response.
