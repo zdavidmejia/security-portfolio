@@ -14,7 +14,10 @@ I began by identifying the workload location in the virtual network. The applica
 
 **Evidence**
 
+![Figure 1](images/lab5/HOP%201.png)
 - Screenshot: HOP 1.png showing `snet-workload` within `vnet-lab-chap5`.
+---
+![Figure 2](images/lab5/HOP%202.png)
 - Screenshot: HOP 2.png showing the subnet configuration.
 
 ---
@@ -25,9 +28,11 @@ I reviewed the network security group associated with the workload subnet. The N
 
 **Evidence**
 
-- Screenshot: HOP 2.1.png showing inbound rules. 
-- Screenshot: Screenshot 2026-12-04 151913.png showing the custom inbound rules in detail. 
-- Screenshot: HOP 2.2.png showing outbound rules. 
+![Figure 2.1](images/lab5/HOP%202.1.png)
+- Screenshot: HOP 2.1.png showing inbound rules.
+---
+![Figure 2](images/lab5/HOP%202.2.png)
+- Screenshot: HOP 2.2.png showing outbound rules.
 
 ---
 
@@ -37,6 +42,7 @@ I reviewed the route table attached to the workload subnet. The table contains a
 
 **Evidence**
 
+![Figure 3](images/lab5/HOP%203.png)
 - Screenshot: HOP 3.png showing the `force-egress` route and virtual appliance next hop. 
 
 ---
@@ -47,8 +53,13 @@ I reviewed the storage account networking configuration and found that public ne
 
 **Evidence**
 
-- Screenshot: HOP 4.png showing public access disabled. 
-- Screenshot: HOP 4.1.png showing the private endpoint connection. 
+![Figure 4](images/lab5/HOP%204.png)
+- Screenshot: HOP 4.png showing public access disabled.
+---
+![Figure 4.1](images/lab5/HOP%204.1.png)
+- Screenshot: HOP 4.1.png showing the private endpoint connection.
+---
+![Figure 4.2](images/lab5/HOP%204.2.png)
 - Screenshot: HOP 4.2.png showing the private endpoint DNS configuration and private IP. 
 
 ---
@@ -59,9 +70,11 @@ The application does not connect to the storage account using an IP address. Ins
 
 **Evidence**
 
-- Screenshot: HOP 5.png showing the DNS zone and A record. 
-- Screenshot: HOP 5.1.png showing the DNS configuration associated with the private endpoint. 
-
+![Figure 5](images/lab5/HOP%205.png)
+- Screenshot: HOP 5.png showing the DNS zone and A record.
+---
+![Figure 5.1](images/lab5/HOP%205.1.png)
+- Screenshot: HOP 5.1.png showing the DNS configuration associated with the private endpoint.
 ---
 
 ## The Answer
