@@ -92,3 +92,23 @@ The workload subnet uses a forced-tunnel design intended to send outbound traffi
 ## Key Technical Finding
 
 Azure routing decisions are based on destination IP addresses. When multiple routes match, Azure selects the most specific route using longest-prefix matching. In this case, the Private Endpoint's `/32` route overrides the subnet's `0.0.0.0/0` user-defined route, causing storage traffic to bypass the forced tunnel and communicate directly with the private endpoint. 
+
+---
+
+## What I Learned
+
+This lab helped me understand how multiple Azure networking components work together to create a complete communication path. Before this exercise, I typically thought about VNets, NSGs, route tables, Private Endpoints, and DNS as separate services. By tracing an actual packet path, I learned how each layer contributes to the final connection decision.
+
+I learned that Private Endpoints do more than provide a private IP address. They also introduce highly specific routing behavior that can override user-defined routes through longest-prefix matching. I also learned that Private DNS Zones are a critical part of the solution because applications normally connect to services by name rather than by IP address. The DNS zone allows the application's DNS lookup to resolve to the Private Endpoint's private IP instead of a public endpoint.
+
+Most importantly, I learned to think about networking as a packet trace rather than a collection of individual Azure services. Instead of asking what a resource is, I learned to ask what decision it makes in the path of the packet. 
+
+---
+
+## What Surprised Me
+
+The most surprising discovery was that a subnet configured with a forced-tunnel route (0.0.0.0/0) does not necessarily send every packet through the firewall. My initial assumption was that all outbound traffic would be inspected by the virtual appliance because the route appeared to cover every possible destination. After investigating the Private Endpoint configuration, I learned that Azure routing uses longest-prefix matching and will choose a more specific route when one exists. In this case, the Private Endpoint's /32 route overrides the forced-tunnel route and sends storage traffic directly to the endpoint. 
+
+I was also surprised by how important DNS was to the overall design. The application never needs to know the Private Endpoint's IP address. By querying the storage account name, the Private DNS Zone automatically returns the private address and makes the entire process transparent to the application. 
+
+This lab changed how I think about troubleshooting network connectivity. Instead of looking for a single configuration setting, I learned that the correct answer often emerges only after following the packet through every layer of the environment.
