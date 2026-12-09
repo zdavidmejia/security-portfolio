@@ -16,7 +16,7 @@ The investigation was performed within the resource group **rg-madhat-lab-chap6*
 
 ## Figure 1. Resource Group Inventory
 
-![Resource Group Inventory](images/stop_5.png)
+![Resource Group Inventory](images/lab6/stop_5.png)
 
 *Figure 1. Resource inventory within the resource group.*
 
@@ -30,7 +30,7 @@ The endpoint hostname represents the beginning of the application's data-access 
 
 ## Figure 2. Storage Account Endpoint Configuration
 
-![Storage Account Endpoint](images/stop_1.png)
+![Storage Account Endpoint](images/lab6/stop_1.png)
 
 *Figure 2. Storage account service endpoints.*
 
@@ -48,7 +48,7 @@ The setting **Allow storage account key access** was configured as **Disabled**,
 
 ## Figure 3. Storage Account Configuration
 
-![Storage Account Configuration](images/stop_2.png)
+![Storage Account Configuration](images/lab6/stop_2.png)
 
 *Figure 3. Storage account configuration showing key-based access disabled.*
 
@@ -56,7 +56,7 @@ Access Control (IAM) permissions were reviewed to identify which application ide
 
 ## Figure 4. IAM Access Review
 
-![IAM Review](images/stop_2.1.png)
+![IAM Review](images/lab6/stop_2.1.png)
 
 *Figure 4. Check Access workflow used to identify assigned identities.*
 
@@ -64,7 +64,7 @@ Review of role assignments identified the managed identity **id-lab-app-chap6** 
 
 ## Figure 5. Managed Identity Role Assignment
 
-![Managed Identity Assignment](images/stop_2.2.png)
+![Managed Identity Assignment](images/lab6/stop_2.2.png)
 
 *Figure 5. Managed identity role assignment on the storage account.*
 
@@ -82,7 +82,7 @@ Public network access was disabled for the primary storage account.
 
 ## Figure 6. Storage Network Configuration
 
-![Storage Networking](images/stop_3.png)
+![Storage Networking](images/lab6/stop_3.png)
 
 *Figure 6. Public network access disabled.*
 
@@ -90,7 +90,7 @@ An approved Azure Private Endpoint was configured for the storage account.
 
 ## Figure 7. Private Endpoint Configuration
 
-![Private Endpoint](images/stop_3.1.png)
+![Private Endpoint](images/lab6/stop_3.1.png)
 
 *Figure 7. Approved private endpoint associated with the storage account.*
 
@@ -98,7 +98,7 @@ The DNS configuration for the private endpoint resolves the storage account host
 
 ## Figure 8. Private Endpoint DNS Resolution
 
-![Private Endpoint DNS](images/stop_3.2.png)
+![Private Endpoint DNS](images/lab6/stop_3.2.png)
 
 *Figure 8. DNS resolution through Azure Private Link.*
 
@@ -116,7 +116,7 @@ Review of Key Vault identified a secret named **app-db-connection**.
 
 ## Figure 9. Key Vault Secrets
 
-![Key Vault Secrets](images/stop_4.png)
+![Key Vault Secrets](images/lab6/stop_4.png)
 
 *Figure 9. Key Vault secret inventory.*
 
@@ -124,7 +124,7 @@ The secret was accessible through the Key Vault data plane using the assigned Ke
 
 ## Figure 10. Secret Version Details
 
-![Secret Details](images/stop_4.2.png)
+![Secret Details](images/lab6/stop_4.2.png)
 
 *Figure 10. Secret version information.*
 
@@ -140,7 +140,7 @@ While the primary storage account implemented multiple security controls, a revi
 
 ## Figure 11. Resource Inventory Identifying the Backup Storage Account
 
-![Resource Inventory](images/stop_5.png)
+![Resource Inventory](images/lab6/stop_5.png)
 
 *Figure 11. Secondary storage account discovered during resource inventory review.*
 
@@ -148,7 +148,7 @@ Unlike the primary storage account, this account allowed public access.
 
 ## Figure 12. Public Network Access Enabled
 
-![Public Access Enabled](images/stop_5.1.png)
+![Public Access Enabled](images/lab6/stop_5.1.png)
 
 *Figure 12. Public network access enabled for the backup storage account.*
 
@@ -156,7 +156,7 @@ Additionally, anonymous blob access was enabled.
 
 ## Figure 13. Anonymous Blob Access Configuration
 
-![Anonymous Blob Access](images/stop_5.2.png)
+![Anonymous Blob Access](images/lab6/stop_5.2.png)
 
 *Figure 13. Anonymous blob access enabled.*
 
@@ -164,7 +164,7 @@ Anonymous users could enumerate container contents without authentication.
 
 ## Figure 14. Public Container Enumeration
 
-![Container Enumeration](images/stop_5.3.png)
+![Container Enumeration](images/lab6/stop_5.3.png)
 
 *Figure 14. Public enumeration of storage container contents.*
 
@@ -172,7 +172,7 @@ The exposed container contained a backup export that could be accessed without a
 
 ## Figure 15. Publicly Accessible Backup Export
 
-![Backup Export](images/stop_5.4.png)
+![Backup Export](images/lab6/stop_5.4.png)
 
 *Figure 15. Publicly accessible backup file.*
 
@@ -190,7 +190,7 @@ These controls were correctly implemented on the primary storage platform.
 
 However, the environment remained vulnerable because a second storage account contained the same data while permitting anonymous public access. The assessment demonstrates a core cloud-security principle:
 
-> Security is not a property of a single resource. Security is a property of every location where the data exists.
+- Security is not a property of a single resource. Security is a property of every location where the data exists.
 
 An attacker does not need to defeat the hardened path when an exposed copy of the same data is available elsewhere.
 
@@ -198,4 +198,4 @@ An attacker does not need to defeat the hardened path when an exposed copy of th
 
 # Resume Line
 
-- Traced a complete Azure data-access chain across Storage Accounts, Private Endpoints, Managed Identities, RBAC, and Key Vault; verified identity-only access and private-network connectivity, 
+> Traced a complete Azure data-access chain across Storage Accounts, Private Endpoints, Managed Identities, RBAC, and Key Vault; verified identity-only access and private-network connectivity, then identified a separate storage account exposing backup data through anonymous public access and recommended remediation.
