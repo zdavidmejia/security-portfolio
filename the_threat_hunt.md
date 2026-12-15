@@ -276,3 +276,9 @@ This investigation followed a complete SOC-style workflow:
 - Confirmed findings through workbook visualization.
 
 The exercise demonstrated not only how to investigate suspicious activity, but also how to evaluate the effectiveness of the monitoring and detection systems themselves.
+
+---
+
+## Resume Line
+
+> Conducted a threat hunt in Azure Log Analytics using KQL to identify a brute-force account compromise, reconstruct authentication activity, investigate Azure Activity logs, uncover a disabled storage diagnostic logging configuration, and identify an alert threshold tuning gap that prevented automated detection.
