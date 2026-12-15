@@ -36,7 +36,7 @@ search "SOC-1058"
 
 ### Screenshot
 
-![Step 1 - Workspace Search](images/step_1.png)
+![Step 1 - Workspace Search](images/lab7/step_1.png)
 
 ### Findings
 
@@ -61,7 +61,7 @@ LabSigninLogs_CL
 
 ### Screenshot
 
-![Step 2 - Failed Sign-in Count](images/step_2.png)
+![Step 2 - Failed Sign-in Count](images/lab7/step_2.png)
 
 ### Investigation Method
 
@@ -93,7 +93,7 @@ LabSigninLogs_CL
 
 ### Screenshot
 
-![Step 2.1 - Authentication Timeline](images/stepviewed.
+![Step 2.1 - Authentication Timeline](images/lab7/step_2.1.png).
 
 ### Query
 
@@ -104,7 +104,7 @@ LabSigninLogs_CL
 
 ### Screenshot
 
-images/step_2.22.png
+![Step 2.22](images/lab7/step_2.22.png)
 
 This revealed additional investigative fields including:
 
@@ -119,7 +119,7 @@ The UserAgent_s field was added to the query to gather more context around the s
 
 ### Screenshot
 
-images/step_2.3.png
+![Step 2.3](images/lab7/step_2.3.png)
 
 ### Findings
 
@@ -147,7 +147,7 @@ The storage account contained no active diagnostic settings.
 
 ### Screenshot
 
-images/step_3.png
+![Step 3](images/lab7/step_3.png)
 
 This raised an important question:
 
@@ -161,19 +161,19 @@ Because administrative actions are recorded in AzureActivity logs, the investiga
 
 ### Screenshot
 
-images/step_3.1.png
+![Step 3.1](images/lab7/step_3.1.png)
 
 The search was narrowed to diagnostic setting deletions.
 
 ### Screenshot
 
-images/step_3.2.png
+![Step 3.2](images/lab7/step_3.2.png)
 
 Finally, the ResourceId field was examined to identify the deleted setting.
 
 ### Screenshot
 
-images/step_3.3.png
+![Step 3.3](images/lab7/step_3.3.png)
 
 ### Findings
 
@@ -199,7 +199,7 @@ The investigation shifted to the alert rule responsible for detecting excessive 
 
 ### Screenshot
 
-images/step_4.png
+![Step 4](images/lab7/step_4.png)
 
 ### Alert Query
 
@@ -207,7 +207,7 @@ The rule counted failed sign-ins and generated an alert only when a configured t
 
 ### Screenshot
 
-images/step_4.1.png
+![Step 4.1](images/lab7/step_4.1.png)
 
 ### Findings
 
@@ -232,11 +232,11 @@ The final validation step reviewed the Sign-Ins Anomaly workbook.
 
 ### Screenshot
 
-images/step_5.png
+![Step 5](images/lab7/step_5.png)
 
 ### Workbook Dashboard
 
-images/step_5.1.png
+![Step 5.1](images/lab7/step_5.1.png)
 
 ### Findings
 
