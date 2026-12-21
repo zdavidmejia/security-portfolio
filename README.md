@@ -17,6 +17,6 @@ Contact: zdavidmejia@gmail.com · https://linkedin.com/in/david-mejia-florez
 | 5 | Network the Operative | Network segmentation | [The Network Trace](network_trace.md) |
 | 6 | Bucket Looting | Storage exposure hunting | [The Data and Secrets Trace](the_data-and-secrets_trace.md) |
 | 7 | Find the Anomaly | Log analysis and KQL | [Find The Anomaly](find_the_anomaly.md) |
-| 8 | Hunt the Threat | SIEM operations (Sentinel) | coming, week 8 |
+| 8 | Hunt the Threat | SIEM operations (Sentinel) | [Hunt The Threat](threat_hunt.md) |
 | 9 | Score the Tenant | Cloud security posture | coming, week 9 |
 | 10 | The Breach (capstone) | Full incident investigation | coming, week 10 |
