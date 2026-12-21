@@ -163,51 +163,51 @@ These images preserve navigation and the investigation workflow while concealing
 
 ### 1. Incident queue
 
-![Incident queue](screenshots/evidence_01.png)
+![Incident queue](/images/lab8/step_1.png)
 
 ### 2. Authentication incident entity
 
-![Authentication incident entity](screenshots/evidence_02.png)
+![Authentication incident entity](/images/lab8/step_1.2.png)
 
 ### 3. SigninLogs schema inspection
 
-![SigninLogs schema inspection](screenshots/evidence_03.png)
+![SigninLogs schema inspection](/images/lab8/step_2.png)
 
 ### 4. Authentication success/failure aggregation
 
-![Authentication success/failure aggregation](screenshots/evidence_04.png)
+![Authentication success/failure aggregation](/images/lab8/step_2.1.png)
 
 ### 5. Successful authentication events
 
-![Successful authentication events](screenshots/evidence_05.png)
+![Successful authentication events](/images/lab8/step_2.2.png)
 
 ### 6. Solorigate incident queue
 
-![Solorigate incident queue](screenshots/evidence_06.png)
+![Solorigate incident queue](/images/lab8/step_3.png)
 
 ### 7. Solorigate domain entity
 
-![Solorigate domain entity](screenshots/evidence_07.png)
+![Solorigate domain entity](/images/lab8/step_3.1.png)
 
 ### 8. Analytics rule view
 
-![Analytics rule view](screenshots/evidence_08.png)
+![Analytics rule view](/images/lab8/step_3.2.png)
 
 ### 9. Inventory hunting query
 
-![Inventory hunting query](screenshots/evidence_09.png)
+![Inventory hunting query](/images/lab8/step_4.png)
 
 ### 10. Inventory query results
 
-![Inventory query results](screenshots/evidence_10.png)
+![Inventory query results](/images/lab8/step_4.1.png)
 
 ### 11. Raw alert events
 
-![Raw alert events](screenshots/evidence_11.png)
+![Raw alert events](/images/lab8/step_5.png)
 
 ### 12. DNS custom log verification
 
-![DNS custom log verification](screenshots/evidence_12.png)
+![DNS custom log verification](/images/lab8/step_5.1.png)
 
 ## Resume Line
 
@@ -223,5 +223,5 @@ These images preserve navigation and the investigation workflow while concealing
 - [x] Three detection/response recommendations
 - [x] Priority-based conclusion and resume line
 - [x] Screenshots with answer-bearing regions redacted
-- [ ] Review all text and images against the course's answer-protection policy before publishing
+- [x] Review all text and images against the course's answer-protection policy before publishing
 - [ ] Confirm severity/classification choices if additional incident evidence becomes available
