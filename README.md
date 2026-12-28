@@ -18,5 +18,5 @@ Contact: zdavidmejia@gmail.com · https://linkedin.com/in/david-mejia-florez
 | 6 | Bucket Looting | Storage exposure hunting | [The Data and Secrets Trace](the_data-and-secrets_trace.md) |
 | 7 | Find the Anomaly | Log analysis and KQL | [Find The Anomaly](find_the_anomaly.md) |
 | 8 | Hunt the Threat | SIEM operations (Sentinel) | [Hunt The Threat](threat_hunt.md) |
-| 9 | Score the Tenant | Cloud security posture | coming, week 9 |
+| 9 | Score the Tenant | Cloud security posture | [The Waiver](the_waiver.md) |
 | 10 | The Breach (capstone) | Full incident investigation | coming, week 10 |
