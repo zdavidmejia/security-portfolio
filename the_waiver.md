@@ -86,54 +86,52 @@ Of the five storage accounts in `rg-madhatlabs-prod-cus`, `stmadhatlabsarchive21
 ### Stop 1: Coverage
 
 **Figure 1.** Five storage accounts in the resource group.  
-![Five storage accounts](screenshots/01-resource-group.png)
+![Five storage accounts](/images/lab9/step_1.png)
 
 **Figure 2.** Defender configuration for the archive account.  
-![Defender configuration](screenshots/02-coverage-disabled.png)
+![Defender configuration](/images/lab9/step_1.2.png)
 
 **Figure 3.** Scoped Azure Resource Graph query returned one account.  
-![Resource Graph output](screenshots/03-resource-graph.png)
+![Resource Graph output](/images/lab9/step_1_3.png)
 
 ### Stop 2: Detection
 
 **Figure 4.** Defender for Cloud security alerts.  
-![Security alerts](screenshots/04-security-alerts.png)
+![Security alerts](/images/lab9/step_2.png)
 
 **Figure 5.** Malware alert details and affected resource.  
-![Alert details](screenshots/05-alert-details.png)
+![Alert details](/images/lab9/step_2.1.png)
 
 **Figure 6.** Alert timestamps and investigation guidance.  
-![Remediation guidance](screenshots/06-alert-remediation.png)
+![Remediation guidance](/images/lab9/remidiation.png)
 
 **Figure 7.** Blob properties and malware scan index tag.  
-![Blob verdict](screenshots/07-blob-verdict.png)
+![Blob verdict](/images/lab9/step_2.2.png)
 
 ### Stop 3: Recommendation
 
 **Figure 8.** Recommendation filters adjusted to expose findings.  
-![Recommendation filters](screenshots/08-recommendations-filter.png)
+![Recommendation filters](/images/lab9/step_3.1.png)
 
 **Figure 9.** Public-access recommendation and MITRE mapping.  
-![Recommendation and MITRE](screenshots/09-recommendation-mitre.png)
+![Recommendation and MITRE](/images/lab9/step_3.2.png)
 
 ### Stop 4: Waiver
 
 **Figure 10.** Exemptions inventory.  
-![Exemptions inventory](screenshots/10-exemptions-list.png)
+![Exemptions inventory](/images/lab9/step_4.1.png)
 
 **Figure 11.** `PublicIntakeWaiver` exemption details.  
-![Waiver details](screenshots/11-waiver-details.png)
+![Waiver details](/images/lab9/step_4.2.png)
 
 ### Stop 5: Unified queue
 
 **Figure 12.** Defender unified incident queue.  
-![Unified queue](screenshots/12-unified-queue.png)
+![Unified queue](/images/lab9/step_5.png)
 
 **Figure 13.** Incident 19 details.  
-![Incident details](screenshots/13-unified-incident.png)
+![Incident details](/images/lab9/step_5.1.png)
 
 ## 12. Portfolio and publication notes
 
-**Suggested resume line (lab work):** Investigated a Defender for Storage malware alert in an Azure lab; audited protection across five storage accounts using the portal and Resource Graph, confirmed the malicious blob verdict, traced a public-access recommendation to an indefinite risk-accepted Azure Policy exemption, and documented incident-response and coverage-remediation actions. **[Project Link]**
-
-**Before publishing:** Redact subscription IDs, tenant details, account identifiers if required by lab rules, user email addresses, and any other environment-specific identifiers from screenshots. The exemption screenshot includes a creator address and a description naming an individual; redact those before posting publicly. Do not publish SAS tokens or secrets. This review documents findings and proposed remediation, **not** completed production changes.
+Investigated a Defender for Storage malware alert in an Azure lab; audited protection across five storage accounts using the portal and Resource Graph, confirmed the malicious blob verdict, traced a public-access recommendation to an indefinite risk-accepted Azure Policy exemption, and documented incident-response and coverage-remediation actions.
