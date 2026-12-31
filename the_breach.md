@@ -333,7 +333,7 @@ Place files with the exact names below under `screenshots/`. The linked evidence
 | 1 | [stage_1.shcema.png](/images/lab10/stage_1.shcema.png), [stage_1.2.schema.png](/images/lab10/stage_1.2.schema.png), [stage1.3.query.png](/images/lab10/stage1.3.query.png), [stage_1.4.query.png](/images/lab10/stage_1.4.query.png), [stage_1.5.query.png](/images/lab10/stage_1.5.query.png), [stage_1.6.query.png](/images/lab10/stage_1.6.query.png), [stage_1.7.query.png](/images/lab10/stage_1.7.query.png), [stage_1.8.quey.png](/images/lab10/stage_1.8.quey.png), [stage1.9.png](/images/lab10/stage1.9.png), [stage_1.10.query.png](/images/lab10/stage_1.10.query.png), [stage1.11.query.png](/images/lab10/stage1.11.query.png) |
 | 2 | [stage_2.png](/images/lab10/stage_2.png) |
 | 3 | [stage_3.png](/images/lab10/stage_3.png) |
-| 4 | [stage_4.png](/images/lab10/stage_4.png), [stage_4.1.png](/images/lab10/stage_4.1.png), [image.png](/images/lab10/image.png) |
+| 4 | [stage_4.png](/images/lab10/stage_4.png), [stage_4.1.png](/images/lab10/stage_4.1.png) |
 | 5 | [stage_5.png](/images/lab10/stage_5.png), [stage_5.1.png](/images/lab10/stage_5.1.png) |
 | 6 | [stage_6.png](/images/lab10/stage_6.png) |
 | 7 | [stage_7.png](/images/lab10/stage_7.png) |
@@ -351,5 +351,3 @@ Place files with the exact names below under `screenshots/`. The linked evidence
 ## 13. Portfolio / resume line
 
 > Reconstructed a ten-stage cloud breach in an Azure lab, from a phished sign-in to DNS-tunneled data exfiltration, using KQL across sign-in, Key Vault, and DNS telemetry plus Entra ID and Azure RBAC audits. Wrote the after-action report with root causes, a containment and eradication plan, and three new detection specs. [Project Link]
-
-**Publication checklist:** Replace `[Project Link]`; upload screenshots under `screenshots/`; review and redact tenant IDs, identifiers, secret IDs, personal data, and any sensitive URLs as appropriate; confirm Markdown and Mermaid rendering; keep all findings clearly labeled **lab work**.
