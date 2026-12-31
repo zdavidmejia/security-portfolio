@@ -7,7 +7,7 @@
 **Status:** Investigation stages completed; recommended eradication and detection rules are **not deployed**  
 **Classification:** Training exercise. All names, identities, and indicators below are lab artifacts. Do not interpret this as a real-world disclosure.
 
-> **Evidence convention:** **Observed** means shown by a portal setting, exported RBAC assignment, or query result. **Briefed** means described in the exercise but not independently proven by available telemetry. **Inferred** means a reasoned conclusion requiring corroboration. Screenshots are referenced by their original filenames; place them in `screenshots/` when publishing. Do not upload secret values, live tokens, or unredacted personal information.
+> **Evidence convention:** **Observed** means shown by a portal setting, exported RBAC assignment, or query result. **Briefed** means described in the exercise but not independently proven by available telemetry. **Inferred** means a reasoned conclusion requiring corroboration.  
 
 ## 1. Executive summary
 
