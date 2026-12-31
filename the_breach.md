@@ -350,4 +350,4 @@ Place files with the exact names below under `screenshots/`. The linked evidence
 
 ## 13. Portfolio / resume line
 
-> Reconstructed a ten-stage cloud breach in an Azure lab, from a phished sign-in to DNS-tunneled data exfiltration, using KQL across sign-in, Key Vault, and DNS telemetry plus Entra ID and Azure RBAC audits. Wrote the after-action report with root causes, a containment and eradication plan, and three new detection specs. [Project Link]
+> Reconstructed a ten-stage cloud breach in an Azure lab, from a phished sign-in to DNS-tunneled data exfiltration, using KQL across sign-in, Key Vault, and DNS telemetry plus Entra ID and Azure RBAC audits. Wrote the after-action report with root causes, a containment and eradication plan, and three new detection specs. 
