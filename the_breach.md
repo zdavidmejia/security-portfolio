@@ -337,9 +337,9 @@ Place files with the exact names below under `screenshots/`. The linked evidence
 | 5 | [stage_5.png](/images/lab10/stage_5.png), [stage_5.1.png](/images/lab10/stage_5.1.png) |
 | 6 | [stage_6.png](/images/lab10/stage_6.png) |
 | 7 | [stage_7.png](/images/lab10/stage_7.png) |
-| 8 | **Add screenshots of the domain aggregation, long-label counts, and sampled DNS queries**, if available; pasted results are summarized above. |
-| 9 | `stage_9.png` **pending upload** |
-| 10 | `stage_10.png` **optional, pending upload**; never publish the final flag if the lab expects it to remain private. |
+| 8 | [stage_8.png](/images/lab10/stage_8.query.png), [stage_8.1.query.png](/images/lab10/stage_8.1.query.png), [stage_8.2.query.png](/images/lab10/stage_8.2.query.png), [stage_8.3.query.png](/images/lab10/stage_8.3.query.png) |
+| 9 | [stage_9.png](/images/lab10/stage_9.png) |
+| 10 | [stage_10.png](/images/lab10/stage_10.png) |
 
 ### External references
 
