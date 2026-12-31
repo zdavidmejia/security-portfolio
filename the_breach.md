@@ -330,13 +330,13 @@ Place files with the exact names below under `screenshots/`. The linked evidence
 
 | Stage | Evidence filename(s) |
 |---|---|
-| 1 | [stage_1.shcema.png](screenshots/stage_1.shcema.png), [stage_1.2.schema.png](screenshots/stage_1.2.schema.png), [stage1.3.query.png](screenshots/stage1.3.query.png), [stage_1.4.query.png](screenshots/stage_1.4.query.png), [stage_1.5.query.png](screenshots/stage_1.5.query.png), [stage_1.6.query.png](screenshots/stage_1.6.query.png), [stage_1.7.query.png](screenshots/stage_1.7.query.png), [stage_1.8.quey.png](screenshots/stage_1.8.quey.png), [stage1.9.png](screenshots/stage1.9.png), [stage_1.10.query.png](screenshots/stage_1.10.query.png), [stage1.11.query.png](screenshots/stage1.11.query.png) |
-| 2 | [stage_2.png](screenshots/stage_2.png) |
-| 3 | [stage_3.png](screenshots/stage_3.png) |
-| 4 | [stage_4.png](screenshots/stage_4.png), [stage_4.1.png](screenshots/stage_4.1.png), [image.png](screenshots/image.png) |
-| 5 | [stage_5.png](screenshots/stage_5.png), [stage_5.1.png](screenshots/stage_5.1.png) |
-| 6 | [stage_6.png](screenshots/stage_6.png) |
-| 7 | [stage_7.png](screenshots/stage_7.png) |
+| 1 | [stage_1.shcema.png](/images/lab10/stage_1.shcema.png), [stage_1.2.schema.png](/images/lab10/stage_1.2.schema.png), [stage1.3.query.png](/images/lab10/stage1.3.query.png), [stage_1.4.query.png](/images/lab10/stage_1.4.query.png), [stage_1.5.query.png](/images/lab10/stage_1.5.query.png), [stage_1.6.query.png](/images/lab10/stage_1.6.query.png), [stage_1.7.query.png](/images/lab10/stage_1.7.query.png), [stage_1.8.quey.png](/images/lab10/stage_1.8.quey.png), [stage1.9.png](/images/lab10/stage1.9.png), [stage_1.10.query.png](/images/lab10/stage_1.10.query.png), [stage1.11.query.png](/images/lab10/stage1.11.query.png) |
+| 2 | [stage_2.png](/images/lab10/stage_2.png) |
+| 3 | [stage_3.png](/images/lab10/stage_3.png) |
+| 4 | [stage_4.png](/images/lab10/stage_4.png), [stage_4.1.png](/images/lab10/stage_4.1.png), [image.png](/images/lab10/image.png) |
+| 5 | [stage_5.png](/images/lab10/stage_5.png), [stage_5.1.png](/images/lab10/stage_5.1.png) |
+| 6 | [stage_6.png](/images/lab10/stage_6.png) |
+| 7 | [stage_7.png](/images/lab10/stage_7.png) |
 | 8 | **Add screenshots of the domain aggregation, long-label counts, and sampled DNS queries**, if available; pasted results are summarized above. |
 | 9 | `stage_9.png` **pending upload** |
 | 10 | `stage_10.png` **optional, pending upload**; never publish the final flag if the lab expects it to remain private. |
